@@ -1,0 +1,16 @@
+name: first workflow
+on: push
+jobs:
+    first-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: checkout
+              uses: actions/checkout@v4
+              with:
+                node-version: 24
+                npm: cache
+            - name: install dependencies
+              run: npm install   
+              
+            - name: make angular build
+              run: npm run build
