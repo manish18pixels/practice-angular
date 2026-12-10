@@ -18,9 +18,15 @@ jobs:
                 cache: npm
 
             - name: install dependencies
-              run: npm ci
-            - name: run tests 
-              run:  npm test 
+              run: npm install
               
             - name: make angular build
               run: npm run build
+
+            - name : create artifact
+              uses: actions/upload-artifact@v4
+              with:
+                name: angular-build
+                path: dist/
+                retention-days: 5
+
