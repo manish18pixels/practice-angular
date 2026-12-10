@@ -12,7 +12,7 @@ jobs:
             - name: setup node
               uses: action/setup-node@v4
               with:
-                node-version: 26
+                node-version: '26'
                 npm: cache
 
             - name: install dependencies
