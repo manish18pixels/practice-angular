@@ -19,6 +19,8 @@ jobs:
 
             - name: install dependencies
               run: npm ci
+            - name: run tests 
+              run:  npm test 
               
             - name: make angular build
               run: npm run build
