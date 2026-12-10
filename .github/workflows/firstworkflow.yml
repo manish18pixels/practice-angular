@@ -11,14 +11,14 @@ jobs:
 
             
 
-            - name: install dependencies
-              run: npm install 
-              
             - name: setup node
-              uses: action/setup-node@v4
+              uses: actions/setup-node@v4
               with:
                 node-version: '26'
-                npm: cache
+                cache: npm
+
+            - name: install dependencies
+              run: npm ci
               
             - name: make angular build
               run: npm run build
