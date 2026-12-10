@@ -9,14 +9,16 @@ jobs:
             - name: checkout
               uses: actions/checkout@v4
 
+            
+
+            - name: install dependencies
+              run: npm install 
+              
             - name: setup node
               uses: action/setup-node@v4
               with:
                 node-version: '26'
                 npm: cache
-
-            - name: install dependencies
-              run: npm install   
               
             - name: make angular build
               run: npm run build
