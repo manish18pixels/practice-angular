@@ -8,14 +8,13 @@ jobs:
         steps:
             - name: checkout
               uses: actions/checkout@v4
-              with:
-                node-version: 24
-                npm: cache
+
             - name: setup node
               uses: action/setup-node@v4
               with:
-                node-version: 24
+                node-version: 26
                 npm: cache
+
             - name: install dependencies
               run: npm install   
               
